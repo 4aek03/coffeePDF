@@ -1,0 +1,18 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+
+# Сборки (APK и QR кладём в GitHub Releases, не в репозиторий)
+release/
+
+# Zepp OS
+watch/node_modules/
+watch/dist/
+sim-debug.log
+
+.DS_Store

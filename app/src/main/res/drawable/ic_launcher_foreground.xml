@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Круглые часы с листом документа на циферблате -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M46,22h16v8h-16z M46,78h16v8h-16z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,28a26,26 0,1 1,0 52a26,26 0,1 1,0 -52z M54,33a21,21 0,1 0,0 42a21,21 0,1 0,0 -42z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M45,41h13l6,6v20h-19z" />
+    <path android:fillColor="#1F3A5F" android:pathData="M48,51h13v2h-13z M48,56h13v2h-13z M48,61h9v2h-9z" />
+</vector>

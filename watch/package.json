@@ -1,0 +1,15 @@
+{
+  "name": "coffeepdf-watch",
+  "version": "0.1.0",
+  "description": "coffeePDF: мини-приложение Zepp OS для Amazfit Active 2 (просмотр PDF/TXT с телефона)",
+  "private": true,
+  "scripts": {
+    "postinstall": "node tools/patch-zml.mjs"
+  },
+  "dependencies": {
+    "@zeppos/zml": "^0.0.50"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}

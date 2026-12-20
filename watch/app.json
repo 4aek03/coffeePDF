@@ -1,0 +1,60 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 1000002,
+    "appName": "coffeePDF",
+    "appType": "app",
+    "version": {
+      "code": 3,
+      "name": "0.3.0-alpha"
+    },
+    "icon": "icon.png",
+    "vender": "watchpdf",
+    "description": "Просмотр PDF (страницами-картинками), TXT и MD, отправленных из приложения coffeePDF на телефоне"
+  },
+  "permissions": [
+    "data:os.device.info",
+    "device:os.local_storage"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "3.6",
+      "target": "4.2",
+      "minVersion": "3.6"
+    }
+  },
+  "targets": {
+    "common": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index",
+            "page/reader",
+            "page/pdf"
+          ]
+        },
+        "app-side": {
+          "path": "app-side/index"
+        }
+      },
+      "platforms": [
+        {
+          "st": "s"
+        },
+        {
+          "st": "r"
+        }
+      ],
+      "designWidth": 390
+    }
+  },
+  "defaultLanguage": "ru-RU",
+  "i18n": {
+    "ru-RU": {
+      "appName": "coffeePDF"
+    },
+    "en-US": {
+      "appName": "coffeePDF"
+    }
+  }
+}
